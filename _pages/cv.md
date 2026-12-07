@@ -11,50 +11,79 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+Mechanical engineering student at Cornell University and Army ROTC cadet with interests in aerospace, aviation, mechanical design, and manufacturing. Seeking opportunities to apply engineering knowledge and develop practical technical experience.
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Mechanical Engineering*  
+  Graduation: May, 2029
 
+- **U.S. Army ROTC - U.S. Army Cadet Command**
+  *U.S. Army commission*
+  Recipient of a four-year, full-tuition ROTC Scholarship.
+
+-**Charlotte Catholic High School**
+  High School Diploma - May 2025
+  Charlotte, NC
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+ - Mechanical fabrication and assembly
+ - Aerospace component inventory
+ - Logistics and operations
+ - Organization and multitasking
+ - Gunsmithing
+ - Precision Assembly
 
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- **Senior Design Project**:  
+  *Design, construction, and testing of remote-controlled aircraft*  
+  - Designed and built a remote controlled aircraft as part of High School engineering course  
+  - Produced working twin-motor aircraft, with four channel control surfaces and multi-angle flaps  
 
 ---
 
-## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+### AEVEX Aerospace — Facilities Technician
+California | June 2024 – August 2024
+
+- Conducted foreign object debris removal on airport ramps.
+- Fabricated supports for aircraft radomes.
+- Constructed toolboxes.
+- Inventoried aircraft wings, rudders, and horizontal stabilizers.
+- Worked in a bilingual environment.
 
 ---
 
-## Achievements & Certifications
-- Certification, issuing organization, year  
+## Achievements and Awards
+
+- Eagle Scout — Boy Scouts of America
+- Four-Year U.S. Army ROTC Scholarship
 
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+
+### Army ROTC
+
+- Cadet at Cornell University.
+
+### Philmont Scout Ranch
+
+- Completed the Rayado Special Trek, a 21-day, 200-mile wilderness expedition.
 
 ---
 
-## References
-Available upon request.
+## Interests
 
+- Aerospace and aviation
+- Scale modeling
+- Canoe tripping
+- Ice hockey
+- Lacrosse
+- Outdoor recreation
+- Content Creation
+- Shooting Sports
